@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clad Legion Digital | Contact</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <a href="index.html" class="logo">CLAD LEGION DIGITAL</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="staff.html">Staff</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1 class="section-title">Contact Clad Legion Digital</h1>
+    <p class="section-subtitle">Reach out for technical support, hardware servicing, or project quotes.</p>
+
+    <div class="contact-grid">
+      <div class="card">
+        <h3>Direct Contact Details</h3>
+        <p><strong>Location:</strong> Thika, Kiambu County, Kenya</p>
+        <p><strong>Phone / WhatsApp:</strong> +254 797 510 626</p>
+        <p><strong>Email:</strong> Rnjoroge2005@gmail.com</p>
+        <p><strong>Business Hours:</strong> Mon – Sat, 8:00 AM – 6:00 PM EAT</p>
+        <a href="https://wa.me" target="_blank" class="btn" style="text-align: center;">Chat on WhatsApp</a>
+      </div>
+
+      <form class="card" onsubmit="event.preventDefault(); alert('Thank you! Your message has been sent to Clad Legion Digital.');">
+        <h3>Send a Service Inquiry</h3>
+        <div class="form-group">
+          <label for="name">Your Name</label>
+          <input type="text" id="name" required placeholder="John Doe">
+        </div>
+        <div class="form-group">
+          <label for="email">Email or Phone Number</label>
+          <input type="text" id="email" required placeholder="+254 7XX XXX XXX">
+        </div>
+        <div class="form-group">
+          <label for="service">Service Needed</label>
+          <select id="service">
+            <option>OS & Software Installation</option>
+            <option>Computer Repair & Hardware Upgrade</option>
+            <option>Networking & Cabling</option>
+            <option>Web Development / M-Pesa API</option>
+            <option>Other ICT Support</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="message">Project or Issue Details</label>
+          <textarea id="message" rows="4" required placeholder="Describe what you need help with..."></textarea>
+        </div>
+        <button type="submit" class="btn">Submit Request</button>
+      </form>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Clad Legion Digital | Thika, Kenya | +254 797 510 626</p>
+  </footer>
+</body>
+</html>
